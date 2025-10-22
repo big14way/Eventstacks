@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Clarinet settings (keep only Devnet for development)
+settings/Mainnet.toml
+settings/Testnet.toml
+
+# Deployment files
+deployments/
+history.txt
+structure.txt
+
+# Temporary files
+*.tmp
+.cache/
+.temp/
+
+# OS files
+Thumbs.db

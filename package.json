@@ -1,0 +1,23 @@
+{
+  "name": "event-ticketing-main",
+  "version": "1.0.0",
+  "description": "A decentralized event management and ticketing system built on the Stacks blockchain using Clarity smart contracts. This project provides a transparent, secure, and tamper-proof solution for creating events, selling tickets, and managing ticket ownership on-chain.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@hirosystems/clarinet-sdk": "^3.8.1",
+    "@hirosystems/clarinet-sdk-wasm": "^3.8.1",
+    "vite": "^7.1.11",
+    "vitest": "^3.2.4",
+    "vitest-environment-clarinet": "^2.5.0"
+  }
+}
