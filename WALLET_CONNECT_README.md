@@ -1,5 +1,9 @@
 # Event Ticketing - WalletConnect Integration Guide
 
+## 🚀 Live Application
+
+**Vercel Deployment:** [https://frontend-64nqikduw-big14ways-projects.vercel.app](https://frontend-64nqikduw-big14ways-projects.vercel.app)
+
 ## 🔗 WalletConnect v2 Integration
 
 This Event Ticketing platform now features full **WalletConnect v2** integration, enabling seamless connections with both browser extensions and mobile wallets!
