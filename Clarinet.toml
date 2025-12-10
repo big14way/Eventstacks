@@ -5,12 +5,12 @@ description = "a decentralized event management and ticketing system built on th
 telemetry = true
 requirements = []
 
-[contracts.event]
+[contracts.event-v4]
 path = "contracts/event.clar"
-depends_on = []
+clarity_version = 4
+epoch = 3.3
 
 [repl]
-costs_version = 2
 parser_version = 2
 
 [repl.analysis]

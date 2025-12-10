@@ -1,6 +1,31 @@
-# Event Ticketing Smart Contract
+# Event Ticketing Smart Contract - Clarity 4 Enhanced ⚡
 
-A decentralized event management and ticketing system built on the Stacks blockchain using Clarity smart contracts. This project provides a transparent, secure, and tamper-proof solution for creating events, selling tickets, and managing ticket ownership on-chain.
+A decentralized event management and ticketing system built on the Stacks blockchain using **Clarity 4** smart contracts. This project provides a transparent, secure, and tamper-proof solution for creating events, selling tickets, and managing ticket ownership on-chain.
+
+## 🔗 Deployed Contract (Testnet)
+
+**Contract Address:** `ST1NA1KECSN6QSZQM652X5AEDKBR6RMEJ0JGCX99Q.event-v4`
+
+**Transaction ID:** `b75cd446424fd9cc62cfa72acb46eaac27e00b282d1d28b8788430086853ae48`
+
+**Clarity Version:** 4 (Epoch 3.3)
+
+**Explorer:** https://explorer.hiro.so/txid/b75cd446424fd9cc62cfa72acb46eaac27e00b282d1d28b8788430086853ae48?chain=testnet
+
+## ✨ New Clarity 4 Features Used
+
+This contract leverages the following **NEW Clarity 4 functions**:
+
+1. **`contract-hash?`** - Get contract hash for integrity verification
+   - Function: `get-contract-hash()` - Returns the contract's hash
+   - Function: `verify-contract-integrity()` - Verifies contract integrity
+
+2. **`to-ascii?`** - Convert uint to ASCII string representation
+   - Function: `get-event-id-string(event-id)` - Converts event ID to ASCII
+   - Function: `get-ticket-id-string(ticket-id)` - Converts ticket ID to ASCII
+
+3. **`stacks-block-height`** - Access current block height for time-based logic
+   - Used throughout for block-height based event scheduling and validation
 
 ## 🎯 What This Project Does
 
